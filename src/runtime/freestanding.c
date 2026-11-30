@@ -2780,6 +2780,7 @@ mt_ssize readlink(const char *path, char *buffer, mt_size size);
 int unlink(const char *path);
 mt_i64 lseek(int fd, mt_i64 offset, int origin);
 int nanosleep(const void *request, void *remaining);
+int gettimeofday(void *time_value, void *timezone_value);
 MT_NORETURN void exit(int status);
 MT_NORETURN void _Exit(int status);
 
